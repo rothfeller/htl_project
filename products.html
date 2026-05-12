@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produkte – HolzWerk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Holz<span>Werk</span></div>
+
+            <!-- Burger-Menü Button (nur auf Smartphone sichtbar) -->
+            <button class="burger-menu" id="burgerBtn">
+                ☰
+            </button>
+
+            <!-- Navigation -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Startseite</a></li>
+                    <li><a href="products.html">Produkte</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Unsere Möbel im Überblick</h1>
+
+        <!-- Tabelle -->
+        <section>
+            <h2>Preistabelle</h2>
+            <table class="produkt-tabelle">
+                <thead>
+                    <tr>
+                        <th>Produkt</th>
+                        <th>Material</th>
+                        <th>Maße (cm)</th>
+                        <th>Preis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Eichentisch</td>
+                        <td>Eiche</td>
+                        <td>180x90</td>
+                        <td>649 €</td>
+                    </tr>
+                    <tr>
+                        <td>Waldbank</td>
+                        <td>Lärche</td>
+                        <td>150x50x45</td>
+                        <td>289 €</td>
+                    </tr>
+                    <tr>
+                        <td>Bücherregal</td>
+                        <td>Kiefer</td>
+                        <td>80x30x120</td>
+                        <td>179 €</td>
+                    </tr>
+                    <tr>
+                        <td>Esstisch Set (4 Stühle)</td>
+                        <td>Buche</td>
+                        <td>160x90</td>
+                        <td>899 €</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Formular für Anfrage -->
+        <section>
+            <!-- Produktanfrage Formular -->
+            <h2>Produktanfrage</h2>
+            <form id="anfrageForm" class="anfrage-form">
+                <input type="text" id="name" placeholder="Name" name="name" required>
+
+                <input type="email" id="email" placeholder="E-Mail" name="email" required>
+
+                <select id="produkt" name="">
+                    <option>Wähle einen Produkt</option>
+                    <option>Eichentisch</option>
+                    <option>Waldbank</option>
+                    <option>Bücherregal</option>
+                </select>
+
+                <textarea id="nachricht" placeholder="Deine Nachricht" rows="4" required></textarea>
+
+                <button type="submit">Anfrage senden</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 HolzWerk – Nachhaltige Möbel aus Leidenschaft</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

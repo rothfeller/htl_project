@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startseite – HolzWerk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Burger-Menü HTML: KI-unterstützt erstellt -->
+    <!-- Ende KI-unterstützter Bereich -->
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Holz<span>Werk</span></div>
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Startseite</a></li>
+                    <li><a href="products.html">Produkte</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Handgemachte Möbel & Inspiration</h1>
+
+        <!-- Nach den <h1> einfügen -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Alle</button>
+            <button class="filter-btn" data-filter="tisch">Tische</button>
+            <button class="filter-btn" data-filter="bank">Bänke</button>
+            <button class="filter-btn" data-filter="regal">Regale</button>
+        </div>
+
+        <!-- Aufzählung (Leistungen) -->
+        <section>
+            <h2>Was wir bieten</h2>
+            <ul>
+                <li>Maßgefertigte Tische & Stühle</li>
+                <li>Restaurierung von Antikmöbeln</li>
+                <li>Individuelle Beratung vor Ort</li>
+                <li>Nachhaltiges, heimisches Holz</li>
+            </ul>
+        </section>
+
+        <!-- Portfolio / Produkte mit CSS-Grid -->
+        <section>
+            <h2>Unsere Highlights</h2>
+            <div class="grid-container">
+                <article class="produkt-card">
+                    <img src="https://placehold.co/400x300?text=Eichentisch" alt="Eichentisch">
+                    <h3>Eichen Esstisch</h3>
+                    <p>Massive Eiche, 180x90cm – handgefertigt.</p>
+                    <span class="preis">649 €</span>
+                </article>
+
+                <article class="produkt-card">
+                    <img src="https://placehold.co/400x300?text=Waldbank" alt="Waldbank">
+                    <h3>Waldbank</h3>
+                    <p>Wetterfest, ideal für Garten & Terrasse.</p>
+                    <span class="preis">289 €</span>
+                </article>
+
+                <article class="produkt-card">
+                    <img src="https://placehold.co/400x300?text=Bücherregal" alt="Bücherregal">
+                    <h3>Bücherregal</h3>
+                    <p>Skandinavisches Design, 3 Fächer.</p>
+                    <span class="preis">179 €</span>
+                </article>
+
+                <article class="produkt-card" data-kategorie="tisch">
+                    <img src="https://placehold.co/400x300?text=Eichentisch" alt="Eichentisch">
+                    <h3>Eichen Esstisch</h3>
+                    <p>Massive Eiche, 180x90cm</p>
+                    <span class="preis">649 €</span>
+                </article>
+
+                <article class="produkt-card" data-kategorie="bank">
+                    <img src="https://placehold.co/400x300?text=Waldbank" alt="Waldbank">
+                    <h3>Waldbank</h3>
+                    <p>Wetterfest, ideal für Garten</p>
+                    <span class="preis">289 €</span>
+                </article>
+
+                <article class="produkt-card" data-kategorie="regal">
+                    <img src="https://placehold.co/400x300?text=Bücherregal" alt="Bücherregal">
+                    <h3>Bücherregal</h3>
+                    <p>Skandinavisches Design</p>
+                    <span class="preis">179 €</span>
+                </article>
+
+                <article class="produkt-card" data-kategorie="tisch">
+                    <img src="https://placehold.co/400x300?text=Beistelltisch" alt="Beistelltisch">
+                    <h3>Beistelltisch</h3>
+                    <p>Aus Walnussholz, 50x50cm</p>
+                    <span class="preis">129 €</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 HolzWerk – Nachhaltige Möbel aus Leidenschaft</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
